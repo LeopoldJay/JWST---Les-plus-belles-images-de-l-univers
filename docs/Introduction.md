@@ -1,0 +1,17 @@
+# Les plus belles images de l'univers
+
+<img src="./images/jwst.jpg" alt="jwst" title="Télescope JWST" width="500">
+
+## Le télescope spatial James Webb (JWST) 
+
+Lancé le 25 décembre 2021, le télescope spatial James Webb est un projet de coopération internationale développé par la [NASA](https://www.nasa.gov/) (National Aeronautics and Space Administration), avec la participation de l'Agence spatiale européenne ([ESA](https://www.esa.int/)) et de l'Agence spatiale canadienne ([ASC](https://www.asc-csa.gc.ca/fra/)). Il s'agit du plus grand télescope jamais construit par l'être humain.
+
+## Objets traités
+
+| Nom | Description | Notebooks concernés | Image |
+| --- | ----------- | ------------------- | ----- |
+| NGC 2207 | NGC 2207 est une galaxie spirale située à 80 millions d'années-lumière, en collision avec la galaxie IC 2163 dans la constellation du Grand Chien. Ce couple de galaxies est connu pour ses nombreuses supernovas et ses régions actives de formation d’étoiles, dues à l’interaction gravitationnelle entre les deux galaxies. | [NGC_2207.ipynb](https://gitlab.univ-lr.fr/projets-l2-2024/full-stack-de-frites/jwst/-/blob/main/NGC_2207/NGC_2207.ipynb) | <figure><img src="./images/objets/ngc2207.jpg" alt="ngc2207" title="NGC 2207 et IC 2163" width="200"><figcaption><i>NGC 2207 et IC 2163</i></figcaption></figure> |
+| NGC 3132 | NGC 3132, aussi appelée la nébuleuse de l’Anneau Austral, est une nébuleuse planétaire située dans la constellation des Voiles à environ 2000 années-lumière de la Terre. Ce phénomène est issu de l’expulsion des couches externes d’une étoile en fin de vie, offrant un spectacle lumineux et détaillé. | [NGC_3132.ipynb](https://gitlab.univ-lr.fr/projets-l2-2024/full-stack-de-frites/jwst/-/blob/main/NGC_3132/NGC_3132.ipynb) | <figure><img src="./images/objets/ngc3132.png" alt="ngc3132" title="NGC 3132" width="200"><figcaption><i>NGC 3132</i></figcaption></figure> |
+| NGC 2936 | Surnommée « le Pingouin », NGC 2936 est une galaxie spirale qui subit une distorsion gravitationnelle causée par sa voisine elliptique NGC 2937. Située dans la constellation de l'Hydre, elle offre un aperçu fascinant des effets des interactions galactiques. | [NGC_2936.ipynb](https://gitlab.univ-lr.fr/projets-l2-2024/full-stack-de-frites/jwst/-/blob/main/NGC2936/NGC_2936.ipynb) | <figure><img src="./images/objets/ngc2936.png" alt="ngc2936" title="NGC 2936 et 2937" width="200"><figcaption><i>NGC 2936 et 2937</i></figcaption></figure> |
+| NGC 5468 | NGC 5468 est une galaxie spirale riche en supernovas, située dans la constellation de la Vierge à 150 millions d'années-lumière. Son orientation face à la Terre en fait une cible idéale pour observer les explosions stellaires et les structures de ses bras spiraux. | [NGC_5468.ipynb](https://gitlab.univ-lr.fr/projets-l2-2024/full-stack-de-frites/jwst/-/blob/main/Objet_NGC_5468/NGC_5468.ipynb) | <figure><img src="./images/objets/ngc5468.jpg" alt="ngc5468" title="NGC 5468" width="200"><figcaption><i>NGC 5468</i></figcaption></figure> |
+| NGC 1512 | NGC 1512 est une vaste galaxie spirale barrée située dans la constellation de l'Horloge, à 40 millions d'années-lumière. Cette galaxie se distingue par un anneau interne intense où se forment des étoiles, ainsi que par ses bras spiraux bien définis. | [NGC_1512.ipynb]() | <figure><img src="./images/objets/ngc1512.jpg" alt="ngc1512" title="NGC 1512" width="200"><figcaption><i>NGC 1512</i></figcaption></figure> |
